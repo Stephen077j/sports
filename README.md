@@ -96,13 +96,3 @@ Se placer dans le dossier `services/`, puis consulter les fichiers Python et les
 - Amélioration de l'architecture et de la communication entre les services.
 - Renforcement des tests et de la qualité du code.
 
-## 👨‍💻 Auteur
-
-**Johary Jonathan**
-
-- GitHub : [@JoharyJonathan](https://github.com/JoharyJonathan)
-- Dépôt du projet : [sports](https://github.com/JoharyJonathan/sports)
-
----
-
-*Projet de développement web autour du commerce en ligne et de l'univers du sport.*
